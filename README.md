@@ -7,7 +7,7 @@ Este projeto analisa os resultados comerciais e operacionais do restaurante **Sa
 - **Faturamento Total:** R$ 364.872,80
 - **Total de Pedidos:** 4.474
 - **Ticket Médio:** R$ 81,55
-- **Média de Avaliação:** 4,03
+- **Média de Avaliação:** 4,43
 - **Tempo Médio de Entrega:** 40,68 min
 
 ## Principal Descoberta
